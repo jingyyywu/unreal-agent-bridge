@@ -6,11 +6,12 @@ knows their project but knows nothing about this tool's internals.
 
 ## What the window shows (since 2026-09-09)
 
-- A catalog row: whether this project's capability catalog is scanned and
-  indexed ("Catalog: ready, scanned <date>, retrieval index yes, embeddings
-  yes"), with the Prepare / Rescan button that does both. The user runs it
-  once per project and after engine, plugin or C++ changes; an agent never
-  needs to ask for it.
+- A catalog row: a green dot and "Catalog: ready" when this project's
+  capability catalog is scanned and indexed, a grey dot and "Catalog: not
+  prepared" otherwise, a spinner while the Prepare / Rescan button's work
+  runs (the scan date and what was built go to the activity log). The user
+  runs it once per project and after engine, plugin or C++ changes; an agent
+  never needs to ask for it.
 - A status line: what the editor is doing right now ("running j-0084 since
   00:31:02: ...", "idle. last job j-0084 done in 0.1 s"). It reflects scripts
   in the editor, not the model thinking.

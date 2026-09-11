@@ -25,7 +25,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-API key lives in `agent_loop\.env` (gitignored), one line:
+API key lives in `agent_loop\.env` (gitignored; `.env.example` is the template), one line:
 `OPENROUTER_API_KEY=...`. `config.py` loads it with `python-dotenv`.
 
 Check key and network any time: `python smoke.py` -> prints `pong`.

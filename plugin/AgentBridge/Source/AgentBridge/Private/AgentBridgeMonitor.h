@@ -230,10 +230,12 @@ public:
 	static void SetPresence(int32 Count, const FString& NewestSession);
 
 	/**
-	 * The catalog row above the cards: one line of state ("Catalog: not
-	 * scanned", "Catalog: ready, scanned 03:41, retrieval index yes,
-	 * embeddings yes", "Catalog: scanning ...") and the Prepare / Rescan
-	 * button, disabled while a scan or index build runs. Posted by the module.
+	 * The catalog row above the cards: a dot (green = ready, grey = not) or a
+	 * spinner while busy, one short line ("Catalog: ready", "Catalog: not
+	 * prepared for this project", "Catalog: scanning", "Catalog: building the
+	 * retrieval index") and the Prepare / Rescan button, disabled while a scan
+	 * or index build runs. The facts (scan date, index, embeddings) go to the
+	 * activity log. Posted by the module.
 	 */
 	static void SetCatalogState(const FString& Text, bool bReady, bool bBusy);
 

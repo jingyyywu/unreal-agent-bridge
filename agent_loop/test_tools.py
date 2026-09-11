@@ -1,4 +1,7 @@
-"""Offline tests for agent_loop/tools.py catalog_lookup (needs the catalog on disk, not the editor).
+"""Tests for agent_loop/tools.py catalog_lookup. They read the project's catalog,
+so either the editor is open on the bridge (the catalog is located through
+it) or AGENTBRIDGE_CATALOG points at a scanned catalog folder:
+    set AGENTBRIDGE_CATALOG=<Project>\Saved\AgentBridge\catalog
     python agent_loop/test_tools.py
 """
 import os

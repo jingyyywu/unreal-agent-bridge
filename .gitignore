@@ -9,6 +9,7 @@ venv/
 # Environment / secrets (API keys never enter the repo)
 .env
 .env.*
+!agent_loop/.env.example
 
 # Machine-local overlay config (points to private skill packs)
 *.local.txt

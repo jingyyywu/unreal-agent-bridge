@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
 	"Version": 4,
-	"VersionName": "0.4.1",
+	"VersionName": "0.4.2",
 	"FriendlyName": "Agent Bridge",
 	"Description": "Let AI agents drive the Unreal editor: a local TCP channel that executes Python sent by an external agent (via MCP), plus a Blueprint-authoring function library (create Blueprints, add variables/components-ready nodes, wire pins, compile). Listens on 127.0.0.1:55557, loopback only. The Agent Bridge Monitor window shows run cards and a chat pane with a built-in agent: the editor runs the agent loop as a child process and talks to it over stdin/stdout, or stays passive for an external agent.",
 	"Category": "Scripting",

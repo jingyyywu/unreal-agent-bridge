@@ -45,7 +45,6 @@ bridge/               transport (job protocol client), executor (safety layer), 
 agent_loop/           minimal hand-written agent loop: propose, validate, execute; the Monitor chat runs it
 skills/               SKILL.md entry, conventions, recipes, incubator
 eval/                 referee, task sets, harness eval (see eval/README.md)
-unreal/               acceptance scripts that run inside the editor
 ```
 
 ## Install
@@ -56,8 +55,11 @@ Once per machine, then once per project, then point an agent at it.
    repository root `.\setup.ps1`. It creates `agent_loop\.venv`, installs the
    packages (the MCP server, retrieval, the bundled loop) and downloads the
    embedding model into the plugin folder (`-NoModel` skips it; intent search
-   then runs on BM25 alone). The bundled loop also needs `OPENROUTER_API_KEY`
-   in `agent_loop\.env`; the MCP path does not.
+   then runs on BM25 alone). The bundled loop and the Monitor's built-in
+   agent call models through OpenRouter: put your own key in
+   `agent_loop\.env` (`setup.ps1` creates it from `.env.example`;
+   `OPENROUTER_API_KEY=...`). The MCP path needs no key: the connected
+   client brings its own model.
 2. **Project side, once per project**: Unreal Engine 5.7, Windows, a
    C++-enabled project (or a prebuilt plugin). Copy or junction
    `plugin/AgentBridge` into the project's `Plugins/` folder, enable "Agent
@@ -69,8 +71,9 @@ Once per machine, then once per project, then point an agent at it.
    catalog". The editor scans its reflected API into the project's
    `Saved/AgentBridge/catalog/` (a few seconds) and then builds the retrieval
    index with the agent-side Python (a minute, a few with embeddings;
-   progress in the Details pane). The row above the cards reads "Catalog:
-   ready, scanned <date>, retrieval index yes, embeddings yes" when done.
+   progress in the Details pane). The row above the cards shows a green dot
+   and "Catalog: ready" when done; the scan date and what was built are in
+   the Details pane.
    Rescan after an engine upgrade, after enabling, updating or removing any
    plugin (this one included), or after adding or changing C++ classes in
    the project; Blueprint, asset and level changes need no rescan. An agent

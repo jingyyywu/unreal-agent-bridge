@@ -4,7 +4,7 @@ AgentBridge client -- send Python code to a running Unreal editor from outside.
 Usage (PowerShell, with the editor open):
     python bridge\\client.py ping                      # connectivity test
     python bridge\\client.py exec "print('hi')"        # run one statement (waits for the result)
-    python bridge\\client.py exec-file unreal\\hello_spawn_cube.py   # run a file
+    python bridge\\client.py exec-file my_script.py              # run a file
     python bridge\\client.py submit "import time; time.sleep(5)"     # job protocol: get an id back at once
     python bridge\\client.py status j-0007            # queued | running | done, modal flag, heartbeat
     python bridge\\client.py result j-0007            # the script's result once done

@@ -25,9 +25,11 @@ if (-not $NoModel) {
     Write-Host "fetching the embedding model into plugin\AgentBridge\Content\Python\models"
     & $py (Join-Path $repo "bridge\retrieval.py") fetch-onnx | Out-Host
 }
-$env = Join-Path $repo "agent_loop\.env"
-if (-not (Test-Path $env)) {
-    Write-Host "NOTE: agent_loop\.env does not exist yet; the bundled loop needs OPENROUTER_API_KEY=<key> in it (the MCP path does not)."
+$envFile = Join-Path $repo "agent_loop\.env"
+if (-not (Test-Path $envFile)) {
+    Copy-Item (Join-Path $repo "agent_loop\.env.example") $envFile
+    Write-Host "NOTE: created agent_loop\.env from .env.example. The bundled loop and the Monitor's built-in agent need your"
+    Write-Host "      OpenRouter key in it (OPENROUTER_API_KEY=...); the MCP path does not."
 }
 Write-Host ""
 Write-Host "Agent side ready: $py"

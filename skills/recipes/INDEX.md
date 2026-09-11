@@ -53,8 +53,8 @@
   the vector-RGB workaround; can be migrated to linearcolor on request.)
 - **Component-level calls**: fetch an inherited native component with
   `add_variable_node(bp, "PointLightComponent", False, ...)` and wire its output
-  into the function node's `self` pin. Pattern demonstrated in
-  `unreal/test_bp_component_call.py`.
+  into the function node's `self` pin (the `make_blinking_light` recipe
+  uses this pattern).
 - `set_pin_default` sets literal defaults on unconnected input pins.
 - Timeline nodes are intentionally unsupported (curve assets can't be scripted)
   -- continuous motion always uses the Tick pattern.

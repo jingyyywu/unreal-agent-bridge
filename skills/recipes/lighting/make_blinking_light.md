@@ -45,13 +45,11 @@ Event Tick -> SetActorHiddenInGame( sin(GetTimeSeconds * BlinkFrequency) > 0 )
   automatically, verified reliable.
 - For a smooth "breathing" fade instead of hard on/off: remap sin into an
   intensity and call LightComponent.SetIntensity with the component getter
-  pattern -- see recipe notes in `unreal/test_bp_component_call.py`.
+  pattern (fetch the inherited component with `add_variable_node` and wire
+  its output into the function node's `self` pin).
 
 ## Acceptance
 
 Compiles OK; BlinkFrequency visible and instance-editable on the BP; the light
 blinks at the expected rate in PIE.
 
-## Reference implementation
-
-`unreal/test_bp_3b_blinking_light.py` (runs end-to-end)
