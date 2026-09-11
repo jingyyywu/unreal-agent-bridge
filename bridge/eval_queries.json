@@ -1,0 +1,190 @@
+[
+  {
+    "q": "set light intensity",
+    "expect": [
+      "*.set_intensity"
+    ]
+  },
+  {
+    "q": "make the lamp brighter",
+    "expect": [
+      "*.set_intensity",
+      "*.set_brightness"
+    ]
+  },
+  {
+    "q": "change light color",
+    "expect": [
+      "*.set_light_color"
+    ]
+  },
+  {
+    "q": "spawn an actor of a class at a location",
+    "expect": [
+      "*.spawn_actor_from_class"
+    ]
+  },
+  {
+    "q": "delete an actor from the level",
+    "expect": [
+      "*.destroy_actor"
+    ]
+  },
+  {
+    "q": "list all actors in the current level",
+    "expect": [
+      "*.get_all_level_actors"
+    ]
+  },
+  {
+    "q": "get selected actors in the editor",
+    "expect": [
+      "*.get_selected_level_actors"
+    ]
+  },
+  {
+    "q": "move an actor to a new position",
+    "expect": [
+      "*.set_actor_location",
+      "*.set_actor_transform"
+    ]
+  },
+  {
+    "q": "rotate an actor",
+    "expect": [
+      "*.set_actor_rotation",
+      "*.add_actor_local_rotation",
+      "*.add_actor_world_rotation"
+    ]
+  },
+  {
+    "q": "scale an actor",
+    "expect": [
+      "*.set_actor_scale3d"
+    ]
+  },
+  {
+    "q": "find a component of a given class on an actor",
+    "expect": [
+      "*.get_component_by_class"
+    ]
+  },
+  {
+    "q": "load an asset from a content path",
+    "expect": [
+      "*.load_asset"
+    ]
+  },
+  {
+    "q": "check whether an asset exists",
+    "expect": [
+      "*.does_asset_exist"
+    ]
+  },
+  {
+    "q": "save an asset to disk",
+    "expect": [
+      "*.save_asset",
+      "*.save_loaded_asset"
+    ]
+  },
+  {
+    "q": "rename an asset",
+    "expect": [
+      "*.rename_asset"
+    ]
+  },
+  {
+    "q": "duplicate an asset",
+    "expect": [
+      "*.duplicate_asset"
+    ]
+  },
+  {
+    "q": "list assets in a folder",
+    "expect": [
+      "*.list_assets"
+    ]
+  },
+  {
+    "q": "create a new blueprint asset",
+    "expect": [
+      "AgentBridgeBPLibrary.create_blueprint_asset",
+      "*.create_blueprint_asset_with_parent"
+    ]
+  },
+  {
+    "q": "add a variable to a blueprint",
+    "expect": [
+      "AgentBridgeBPLibrary.add_variable",
+      "*.add_member_variable"
+    ]
+  },
+  {
+    "q": "connect two pins in a blueprint graph",
+    "expect": [
+      "AgentBridgeBPLibrary.connect_pins"
+    ]
+  },
+  {
+    "q": "compile a blueprint",
+    "expect": [
+      "AgentBridgeBPLibrary.compile_bp",
+      "*.compile_blueprint"
+    ]
+  },
+  {
+    "q": "add an event node like BeginPlay",
+    "expect": [
+      "AgentBridgeBPLibrary.add_event_node"
+    ]
+  },
+  {
+    "q": "read back all nodes of a blueprint graph",
+    "expect": [
+      "AgentBridgeBPLibrary.dump_graph"
+    ]
+  },
+  {
+    "q": "set a static mesh on a component",
+    "expect": [
+      "*.set_static_mesh"
+    ]
+  },
+  {
+    "q": "assign a material to a mesh",
+    "expect": [
+      "*.set_material"
+    ]
+  },
+  {
+    "q": "create a dynamic material instance",
+    "expect": [
+      "*.create_dynamic_material_instance"
+    ]
+  },
+  {
+    "q": "set a scalar parameter on a material instance",
+    "expect": [
+      "*.set_scalar_parameter_value"
+    ]
+  },
+  {
+    "q": "hide an actor in game",
+    "expect": [
+      "*.set_actor_hidden_in_game"
+    ]
+  },
+  {
+    "q": "set the label shown in the outliner",
+    "expect": [
+      "*.set_actor_label"
+    ]
+  },
+  {
+    "q": "get the editor world",
+    "expect": [
+      "*.get_editor_world"
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+# agent_loop runtime
+openai
+python-dotenv
+# retrieval layer (bridge/retrieval.py): BM25 + bundled ONNX embeddings
+rank-bm25
+numpy
+onnxruntime
+tokenizers
+# only needed once, to fetch the ONNX model into the plugin folder
+huggingface_hub

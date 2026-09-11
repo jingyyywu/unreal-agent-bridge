@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Environment / secrets (API keys never enter the repo)
+.env
+.env.*
+
+# Machine-local overlay config (points to private skill packs)
+*.local.txt
+
+# Project-specific skill overlay (machine-local, never published).
+# Nothing in this folder may ever be committed or pushed.
+skills/overlay/
+
+# UE test project (never committed: huge and mostly binary)
+UE_Project/
+
+# Bundled embedding model (ONNX, ~90 MB; fetched by `python bridge/retrieval.py fetch-onnx`, shipped in dist)
+plugin/AgentBridge/Content/Python/models/
+
+# Plugin build artifacts (source is committed, artifacts are not;
+# the junction makes builds land under plugin/)
+plugin/**/Binaries/
+plugin/**/Intermediate/
+
+# Packaged plugin output (BuildPlugin results; zip and ship, don't commit)
+dist/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/

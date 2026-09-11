@@ -1,0 +1,29 @@
+{
+	"FileVersion": 3,
+	"Version": 4,
+	"VersionName": "0.4.1",
+	"FriendlyName": "Agent Bridge",
+	"Description": "Let AI agents drive the Unreal editor: a local TCP channel that executes Python sent by an external agent (via MCP), plus a Blueprint-authoring function library (create Blueprints, add variables/components-ready nodes, wire pins, compile). Listens on 127.0.0.1:55557, loopback only. The Agent Bridge Monitor window shows run cards and a chat pane with a built-in agent: the editor runs the agent loop as a child process and talks to it over stdin/stdout, or stays passive for an external agent.",
+	"Category": "Scripting",
+	"CreatedBy": "",
+	"CreatedByURL": "https://github.com/jingyyywu/unreal-agent-bridge",
+	"DocsURL": "https://github.com/jingyyywu/unreal-agent-bridge",
+	"SupportURL": "https://github.com/jingyyywu/unreal-agent-bridge/issues",
+	"EngineVersion": "5.7.0",
+	"CanContainContent": true,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "AgentBridge",
+			"Type": "Editor",
+			"LoadingPhase": "PostEngineInit",
+			"PlatformAllowList": [ "Win64" ]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "PythonScriptPlugin",
+			"Enabled": true
+		}
+	]
+}
