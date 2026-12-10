@@ -36,7 +36,7 @@
 | Skeletal meshes (settings) | done, via subsystem + generic batch | SkeletalMeshEditorSubsystem |
 | Sounds (properties) | done, generic batch | batch_set_asset_properties |
 | Niagara (user params, placement) | partial, params only -- GRAPH authoring not exposed, C++ big-ticket | roadmap |
-| AnimBP (state machines, anim graphs) | not exposed, C++ big-ticket (TornLux AnimLibrary precedent) | roadmap |
+| AnimBP (state machines, anim graphs) | not exposed, C++ big-ticket | roadmap |
 | Landscape / Foliage painting | not exposed, tooling-heavy, not scriptable cleanly | roadmap |
 | UMG widget authoring | not exposed, unexplored | roadmap |
 
