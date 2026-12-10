@@ -63,6 +63,18 @@ The same window has a chat pane with a built-in agent, so you never have to
 leave the editor. Running your own agent instead? Switch the pane to external
 mode and it shows that agent's cards.
 
+The picture above is a drawing. This is the real thing, in Unreal Engine 5.7:
+the Monitor docked beside a level, after the built-in agent was asked to
+"hang a ceiling lamp over the table and make its light blink slowly".
+
+<p align="center">
+  <img src="media/ui-editor.png" width="880" alt="Screenshot of the Unreal editor. The viewport shows two chairs, a table and a ceiling lamp hanging above it. On the right the Agent Bridge Monitor shows a finished run card with four steps, Keep and Undo all buttons, and the built-in agent's chat. The editor's Undo History lists the agent's edits one by one.">
+</p>
+
+<p align="center">
+  <img src="media/ui-monitor.png" width="440" alt="Screenshot of the Agent Bridge Monitor panel on its own: agent session and catalog status, the run card Ceiling Lamp Over Table with four finished steps and Keep and Undo all buttons, and below it the built-in agent's chat pane with its reply and a message box.">
+</p>
+
 ## Quick start
 
 You need Windows, Unreal Engine 5.7, Python 3.10 or newer, and a C++-enabled
@@ -201,7 +213,7 @@ bridge/               transport (job protocol client), executor (safety layer), 
 agent_loop/           minimal hand-written agent loop: propose, validate, execute; the Monitor chat runs it
 skills/               SKILL.md entry, conventions, recipes, incubator
 eval/                 referee, task sets, harness eval (see eval/README.md)
-media/                the pictures on this page
+media/                the pictures on this page (pixel drawings and two real screenshots)
 ```
 
 ## Evaluation
